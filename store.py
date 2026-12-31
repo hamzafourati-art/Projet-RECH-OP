@@ -1,7 +1,7 @@
 """Accès au graphe de connaissances : Neo4j (réel) ou mémoire (secours, mêmes résultats)."""
 import os
-from . import cypher as Q
-from .data import load_all
+import cypher as Q
+from data import load_all
 
 class MemoryStore:
     name = "Mémoire (CSV, équivalent du graphe)"

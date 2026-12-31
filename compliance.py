@@ -1,5 +1,5 @@
 """Vérification de conformité réglementaire et alertes météo."""
-from .optimize import DAY
+from optimize import DAY
 
 def weather_alerts(wx, hs_warn=3.0, hs_danger=4.5, wind_warn=30.0):
     out = []

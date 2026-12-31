@@ -1,7 +1,7 @@
 import csv
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(__file__).resolve().parent
 NUM = {"ports": ("lat","lon","max_draft_m","max_loa_m"),
        "ships": ("loa_m","draft_m","vmin_kn","vmax_kn","vservice_kn","k_fuel","hotel_t_h","passengers"),
        "zones": ("lat","lon","hs_m","wind_kn","risk"),

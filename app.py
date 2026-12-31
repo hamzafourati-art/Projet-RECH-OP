@@ -5,12 +5,12 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from navmar import cypher as Q
-from navmar.store import get_store
-from navmar.model import weather, speed_options
-from navmar.routing import ctx_map, route, DEFAULT_W
-from navmar.optimize import build_problem, solve, baseline, sweep, PRESETS, START, DAY
-from navmar.compliance import weather_alerts, check_plan
+import cypher as Q
+from store import get_store
+from model import weather, speed_options
+from routing import ctx_map, route, DEFAULT_W
+from optimize import build_problem, solve, baseline, sweep, PRESETS, START, DAY
+from compliance import weather_alerts, check_plan
 
 st.set_page_config(page_title="Aide à la navigation – paquebot", page_icon="🚢", layout="wide")
 BASE = dt.datetime(2027, 6, 6)  # jour 0 (date indicative)

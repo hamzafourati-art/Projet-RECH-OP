@@ -1,8 +1,8 @@
 """Ordonnancement des escales et arbitrage vitesse / consommation / horaires (OR-Tools CP-SAT)."""
 from dataclasses import dataclass
 from ortools.sat.python import cp_model
-from .model import metrics, allowed_speeds, service_speed, CO2_PER_T
-from .routing import ctx_map, route, DEFAULT_W
+from model import metrics, allowed_speeds, service_speed, CO2_PER_T
+from routing import ctx_map, route, DEFAULT_W
 
 DAY, START = 1440, 18 * 60   # départ du 1er port à 18h00 (minutes depuis minuit du jour 0)
 SCALE = 100_000

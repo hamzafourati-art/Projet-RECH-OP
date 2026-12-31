@@ -1,7 +1,7 @@
 """Routage multi-critères sur le graphe des ports compatibles (NetworkX)."""
 from itertools import islice
 import networkx as nx
-from .model import metrics, service_speed, leg_context
+from model import metrics, service_speed, leg_context
 
 DEFAULT_W = {"cost": 1.0, "em": 0.5, "time": 0.5, "punct": 1.0, "comfort": 1.0, "risk": 1.0}
 
