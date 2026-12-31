@@ -1,0 +1,7 @@
+id,name,lat,lon,hs_m,wind_kn,risk
+SIC,Canal de Sicile,36.0,12.5,1.3,17,0.5
+TYR,Mer Tyrrhénienne,40.0,12.5,1.1,14,0.35
+LIG,Mer Ligure,43.6,8.7,1.0,13,0.4
+GDL,Golfe du Lion,42.8,4.5,1.6,20,0.7
+BAL,Baléares,39.3,3.0,1.0,14,0.35
+MES,Détroit de Messine,38.2,15.6,0.6,12,0.5

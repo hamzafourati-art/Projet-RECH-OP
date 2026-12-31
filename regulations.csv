@@ -1,0 +1,5 @@
+id,name,kind,value,portion,threshold,source,applies_to
+R_SECA,"Zone d'émissions de soufre – Méditerranée (0,10 % S)",fuel_sulphur,0.1,1.0,0,MARPOL Annexe VI (à vérifier),SIC;TYR;LIG;GDL;BAL;MES
+R_MES,Limitation de vitesse – Détroit de Messine,speed_limit,10,0.35,0,Exemple pédagogique,MES
+R_PEL,Recommandation de vitesse – sanctuaire Pelagos,speed_limit,13,0.3,0,Exemple pédagogique,LIG
+R_HW,Plafond de vitesse par mauvais temps (houle ≥ seuil),heavy_weather_cap,12,1.0,4.0,Consigne interne (exemple),SIC;TYR;LIG;GDL;BAL

@@ -1,0 +1,4 @@
+id,name,loa_m,draft_m,vmin_kn,vmax_kn,vservice_kn,k_fuel,hotel_t_h,passengers
+MAJ,Méditerranée Majestic,294,8.2,10,22,19,0.00086,0.9,3000
+MIS,Mistral Star,215,6.5,9,21,18,0.00052,0.5,1500
+AZU,Azur Explorer,110,4.0,8,16,13,0.00012,0.08,300
